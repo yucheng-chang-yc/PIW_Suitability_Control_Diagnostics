@@ -1,0 +1,25 @@
+scenario,outcome,model,feature_set,r2_mean,r2_sd,mae_mean,macro_f1_mean,macro_f1_sd,log_loss_mean
+S0,PIW utilisation gap,Interpretable ridge,Full,0.14416188237124275,0.01040053315170667,0.5784120386374592,,,
+S0,PIW utilisation gap,Interpretable ridge,PIW + product offer/exposure,0.13076639259059994,0.010110329350981953,0.5962050089081029,,,
+S0,PIW utilisation gap,Interpretable ridge,PIW + questionnaire detail,0.14545207568736218,0.010955549748832259,0.5778012754221417,,,
+S0,PIW utilisation gap,Interpretable ridge,PIW only,0.13189288341132727,0.010633627245549105,0.5958322499376791,,,
+S0,Product category,Interpretable multinomial,Full,,,,0.23089490643716917,0.009872274130544903,1.3911286135601701
+S0,Product category,Interpretable multinomial,PIW + product offer/exposure,,,,0.19705792728030153,0.016867474461540025,1.3893748687792045
+S0,Product category,Interpretable multinomial,PIW + questionnaire detail,,,,0.22931437965457388,0.009893104203056698,1.3886810189845733
+S0,Product category,Interpretable multinomial,PIW only,,,,0.1452535320385655,0.023948906007645602,1.3869407862238607
+S1,PIW utilisation gap,Interpretable ridge,Full,0.3337647484123412,0.015418796549172168,0.4866848273428941,,,
+S1,PIW utilisation gap,Interpretable ridge,PIW + product offer/exposure,0.1335535632100874,0.017643692457612638,0.5926006839483465,,,
+S1,PIW utilisation gap,Interpretable ridge,PIW + questionnaire detail,0.33401447494019176,0.015819587962610293,0.4865730917956272,,,
+S1,PIW utilisation gap,Interpretable ridge,PIW only,0.13410623850646164,0.018440043823939774,0.592481483759981,,,
+S1,Product category,Interpretable multinomial,Full,,,,0.39209017892070686,0.0027593832627293155,1.2274975320090546
+S1,Product category,Interpretable multinomial,PIW + product offer/exposure,,,,0.35841088810658867,0.006958652220673102,1.269123944756283
+S1,Product category,Interpretable multinomial,PIW + questionnaire detail,,,,0.3930303831710419,0.0016390839366003153,1.2263366797399078
+S1,Product category,Interpretable multinomial,PIW only,,,,0.35192981967128534,0.0038085824112782086,1.2676538221536735
+S2,PIW utilisation gap,Interpretable ridge,Full,0.4485342035661059,0.011457362293819441,0.420565564416506,,,
+S2,PIW utilisation gap,Interpretable ridge,PIW + product offer/exposure,0.4444636342923124,0.01180256875914815,0.4273490615065529,,,
+S2,PIW utilisation gap,Interpretable ridge,PIW + questionnaire detail,0.1560171744140526,0.007919352546424596,0.5764490819275118,,,
+S2,PIW utilisation gap,Interpretable ridge,PIW only,0.1395394775903966,0.007285396641153385,0.5953197101402928,,,
+S2,Product category,Interpretable multinomial,Full,,,,0.7254817414240557,0.010951855335472077,0.8936108530193444
+S2,Product category,Interpretable multinomial,PIW + product offer/exposure,,,,0.7254817414240557,0.010951855335472077,0.8921889126143083
+S2,Product category,Interpretable multinomial,PIW + questionnaire detail,,,,0.23340787408802796,0.01249456790133246,1.3890183717257851
+S2,Product category,Interpretable multinomial,PIW only,,,,0.18552699713228055,0.03827863339603585,1.3867745243324419

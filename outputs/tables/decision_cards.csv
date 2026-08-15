@@ -1,0 +1,4 @@
+scenario,title,signal,piw_only_r2,questionnaire_increment,offer_exposure_increment,decision
+S0,Preserve the existing PIW layer,No additional layer produces a stable material increment.,0.13189288341132727,0.013559192276034915,-0.0011264908207273272,Keep PIW and avoid unsupported complexity.
+S1,Use preference information within the PIW-eligible set,Questionnaire composition retains within-PIW information.,0.13410623850646164,0.19990823643373012,-0.0005526752963742332,Keep the PIW ceiling unchanged and use the signal only inside the eligible product set.
+S2,Capture exposure and change product presentation,Offer/exposure data dominates the diagnostic evidence.,0.1395394775903966,0.01647769682365602,0.3049241567019158,"Keep PIW unchanged; capture the offered set and featured exposure, then change product-presentation logic."

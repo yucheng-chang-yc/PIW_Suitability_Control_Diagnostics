@@ -1,0 +1,3 @@
+period,n,mean_final_piw,mean_purchased_risk,mean_gap,sd_gap,compliance_rate
+early,6000,3.52,2.56,0.96,0.7039052354046471,1.0
+later,6000,3.52,2.56,0.96,0.8102526878920997,1.0

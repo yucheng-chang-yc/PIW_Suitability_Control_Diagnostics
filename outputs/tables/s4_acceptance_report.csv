@@ -1,0 +1,11 @@
+check,value,operator,threshold,status
+Period mean-gap surfaces are near-matched,0.0,<=,0.01,PASS
+Compliance remains intact,1.0,>=,1.0,PASS
+Random grouped holdout looks usable,0.26738445103702535,>=,0.2,PASS
+Forward transfer reveals failure,0.005134762816270788,<=,0.05,PASS
+Early regime is internally learnable,0.3189259991555474,>=,0.2,PASS
+Later regime is internally learnable,0.4721874612209501,>=,0.3,PASS
+Period-aware model improves on period-blind random model,0.1419026723973097,>=,0.08,PASS
+True within-regime placebo exceeds true forward transfer,0.38832407600681357,>=,0.2,PASS
+Multi-seed random-forward gap is stable,0.26322364855872254,>=,0.2,PASS
+At least 90% of seeds expose weak forward transfer,1.0,>=,0.9,PASS

@@ -1,0 +1,22 @@
+scenario,mechanism_strength,measurement_view,outcome,model,feature_set,r2,mae
+S1,moderate,complete,PIW utilisation gap,Interpretable ridge,PIW only,0.1399929187287744,0.601526771556879
+S1,moderate,complete,PIW utilisation gap,Interpretable ridge,PIW + questionnaire detail,0.34587667774858044,0.4929142051061495
+S1,moderate,complete,PIW utilisation gap,Interpretable ridge,Full,0.34577203604047035,0.49336458230153735
+S1,moderate,questionnaire_noise_20,PIW utilisation gap,Interpretable ridge,PIW only,0.1399929187287744,0.601526771556879
+S1,moderate,questionnaire_noise_20,PIW utilisation gap,Interpretable ridge,PIW + questionnaire detail,0.29620299738780553,0.5175036034231338
+S1,moderate,questionnaire_noise_20,PIW utilisation gap,Interpretable ridge,Full,0.29629503049800154,0.5179699514378968
+S1,moderate,questionnaire_noise_35,PIW utilisation gap,Interpretable ridge,PIW only,0.1399929187287744,0.601526771556879
+S1,moderate,questionnaire_noise_35,PIW utilisation gap,Interpretable ridge,PIW + questionnaire detail,0.2934499602844787,0.5242559789008556
+S1,moderate,questionnaire_noise_35,PIW utilisation gap,Interpretable ridge,Full,0.2933407339893398,0.5240174842046342
+S2,moderate,complete,PIW utilisation gap,Interpretable ridge,PIW only,0.13560634467416166,0.5906080266366709
+S2,moderate,complete,PIW utilisation gap,Interpretable ridge,PIW + broad product-shelf summary,0.21415204110194486,0.5527312065718647
+S2,moderate,complete,PIW utilisation gap,Interpretable ridge,PIW + product offer/exposure,0.44947881227489783,0.4220015490461198
+S2,moderate,complete,PIW utilisation gap,Interpretable ridge,Full,0.45280221629017603,0.4143610963134496
+S2,moderate,exposure_noise_20,PIW utilisation gap,Interpretable ridge,PIW only,0.13560634467416166,0.5906080266366709
+S2,moderate,exposure_noise_20,PIW utilisation gap,Interpretable ridge,PIW + broad product-shelf summary,0.1663034138926729,0.5759708436065307
+S2,moderate,exposure_noise_20,PIW utilisation gap,Interpretable ridge,PIW + product offer/exposure,0.37165314959548756,0.4715162333796383
+S2,moderate,exposure_noise_20,PIW utilisation gap,Interpretable ridge,Full,0.3779620914294204,0.46108116612680977
+S2,moderate,exposure_noise_35,PIW utilisation gap,Interpretable ridge,PIW only,0.13560634467416166,0.5906080266366709
+S2,moderate,exposure_noise_35,PIW utilisation gap,Interpretable ridge,PIW + broad product-shelf summary,0.15275533389057927,0.5793381348722503
+S2,moderate,exposure_noise_35,PIW utilisation gap,Interpretable ridge,PIW + product offer/exposure,0.34554896362715715,0.49064840381939584
+S2,moderate,exposure_noise_35,PIW utilisation gap,Interpretable ridge,Full,0.3542374012099737,0.47975436731637017

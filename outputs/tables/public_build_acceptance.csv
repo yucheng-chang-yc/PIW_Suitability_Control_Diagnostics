@@ -1,0 +1,8 @@
+check,observed_value,operator,threshold,unit,status
+S0 bounded,0.013559192276034915,<=,0.03,held_out_r2_increment,PASS
+S1 questionnaire material,0.19990823643373012,>=,0.15,held_out_r2_increment,PASS
+S2 exposure material,0.3049241567019158,>=,0.2,held_out_r2_increment,PASS
+Expected surface similarity bounded,0.018333333333333347,<=,0.02,population_weighted_total_variation,PASS
+Expected surface distance monotonic,3.0,==,3.0,scenario_pairs,PASS
+S4 forward weak,0.005134762816270788,<=,0.05,held_out_r2,PASS
+S4 acceptance,10.0,==,10.0,checks_passed,PASS

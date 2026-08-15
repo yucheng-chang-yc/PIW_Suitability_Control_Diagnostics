@@ -1,0 +1,53 @@
+{
+  "raw_score": 116.5,
+  "initial_piw": 6,
+  "final_piw": 2,
+  "question_scores": {
+    "Q0": 12.0,
+    "Q1": 0.5,
+    "Q2": 12.0,
+    "Q3": 2.0,
+    "Q4": 2.0,
+    "Q5": 12.0,
+    "Q6": 12.0,
+    "Q7": 12.0,
+    "Q8": 12.0,
+    "Q9": 12.0,
+    "Q10": 12.0,
+    "Q11": 4.0,
+    "Q12": 12.0
+  },
+  "triggered_rules": [
+    {
+      "rule_id": "education_junior_high_or_below",
+      "outcome_piw": 4,
+      "provenance": "domain_experience_reconstruction",
+      "normative_basis": "product_specific_regulatory_context",
+      "implementation_basis": "operationalised_threshold",
+      "public_source_refs": [
+        "SRC-03"
+      ]
+    },
+    {
+      "rule_id": "guardianship_or_assistance",
+      "outcome_piw": 2,
+      "provenance": "domain_experience_reconstruction",
+      "normative_basis": "external_legal_context_dependency",
+      "implementation_basis": "operationalised_threshold",
+      "public_source_refs": []
+    },
+    {
+      "rule_id": "risk_weighted_above_return",
+      "outcome_piw": 4,
+      "provenance": "domain_experience_reconstruction",
+      "normative_basis": "general_suitability_regulatory_baseline",
+      "implementation_basis": "operationalised_threshold",
+      "public_source_refs": [
+        "SRC-01"
+      ]
+    }
+  ],
+  "status_actions": [
+    "professional_investor_status_cancelled"
+  ]
+}

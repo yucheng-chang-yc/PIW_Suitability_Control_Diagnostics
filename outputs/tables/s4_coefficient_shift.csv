@@ -1,0 +1,13 @@
+period,feature,standardised_coefficient
+early,final_piw,0.7659044294646025
+early,profile_growth_score,-0.3161038943870732
+early,profile_knowledge_score,-0.11362922472497701
+early,profile_loss_tolerance,-0.2649410985673812
+early,profile_horizon_score,0.04524427346107076
+early,profile_capacity_score,0.004308761051363845
+later,final_piw,0.6729444464209414
+later,profile_growth_score,0.1825701096327069
+later,profile_knowledge_score,-0.06617846204326013
+later,profile_loss_tolerance,0.17829210527789832
+later,profile_horizon_score,-0.347497043775441
+later,profile_capacity_score,-0.47008711739057746

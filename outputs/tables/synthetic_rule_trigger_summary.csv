@@ -1,0 +1,13 @@
+rule_id,count,share
+q8_q9_inconsistency,499,0.08316666666666667
+expenses_at_or_above_income,393,0.0655
+no_short_term_emergency_funds,282,0.047
+risk_weighted_above_return,239,0.03983333333333333
+education_junior_high_or_below,82,0.013666666666666667
+elderly_vulnerable,80,0.013333333333333334
+principal_protection_first,74,0.012333333333333333
+liquidity_within_3_months,50,0.008333333333333333
+minor,50,0.008333333333333333
+protected_disability,26,0.004333333333333333
+age_85_plus,24,0.004
+guardianship_or_assistance,19,0.0031666666666666666

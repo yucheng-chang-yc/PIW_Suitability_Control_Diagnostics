@@ -1,0 +1,6 @@
+﻿branch,diagnosis,evidence,decision
+Control,Invalid semantics or references,Configuration validation,Repair the control layer
+S0,No stable residual signal,Max increment 0.014,Preserve PIW
+S1,Questionnaire investment-orientation signal,Increment 0.200,Use preference within the PIW-eligible product set
+S2,Offer/exposure signal,Increment 0.305,Capture exposure and change product presentation
+S4,Forward transfer failure,Random 0.267; forward 0.005,Add forward validation

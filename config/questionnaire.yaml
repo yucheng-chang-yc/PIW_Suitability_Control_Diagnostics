@@ -1,0 +1,366 @@
+version: '0.3'
+name: anonymised_piw_questionnaire_reconstruction
+score_range:
+- 0
+- 126
+q9_aggregation: max_selected_score
+piw_bands:
+- level: 1
+  lower_inclusive: 0
+  upper_exclusive: 21
+- level: 2
+  lower_inclusive: 21
+  upper_exclusive: 42
+- level: 3
+  lower_inclusive: 42
+  upper_exclusive: 63
+- level: 4
+  lower_inclusive: 63
+  upper_exclusive: 84
+- level: 5
+  lower_inclusive: 84
+  upper_exclusive: 105
+- level: 6
+  lower_inclusive: 105
+  upper_inclusive: 126
+questions:
+- id: Q0
+  label: 年齡區間
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q0_O1
+    label: 未滿7歲
+    score: 0
+  - id: Q0_O2
+    label: 7至19歲
+    score: 4
+  - id: Q0_O3
+    label: 20至29歲
+    score: 8
+  - id: Q0_O4
+    label: 30至39歲
+    score: 12
+  - id: Q0_O5
+    label: 40至49歲
+    score: 12
+  - id: Q0_O6
+    label: 50至59歲
+    score: 8
+  - id: Q0_O7
+    label: 60至69歲
+    score: 4
+  - id: Q0_O8
+    label: 高齡區間
+    score: 0
+  basis:
+    normative: product_specific_regulatory_context
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-03
+- id: Q1
+  label: 最高教育程度
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q1_O1
+    label: 國中或以下
+    score: 0.5
+  - id: Q1_O2
+    label: 高中或高職
+    score: 1
+  - id: Q1_O3
+    label: 大學或專科
+    score: 1.5
+  - id: Q1_O4
+    label: 研究所或以上
+    score: 2
+  basis:
+    normative: product_specific_regulatory_context
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-03
+- id: Q2
+  label: 年收入區間
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q2_O1
+    label: 50萬元以下
+    score: 0
+  - id: Q2_O2
+    label: 超過50萬至200萬元
+    score: 3
+  - id: Q2_O3
+    label: 超過200萬至500萬元
+    score: 6
+  - id: Q2_O4
+    label: 超過500萬至1,000萬元
+    score: 9
+  - id: Q2_O5
+    label: 超過1,000萬元
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+    - SRC-05
+- id: Q3
+  label: 職業類別
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q3_O1
+    label: 金融或保險相關工作
+    score: 2
+  - id: Q3_O2
+    label: 其他職業類別
+    score: 0
+  basis:
+    normative: product_specific_regulatory_context
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-03
+- id: Q4
+  label: 主要資金來源
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q4_O1
+    label: 薪資或其他固定收入
+    score: 0
+  - id: Q4_O2
+    label: 退休給付
+    score: 0
+  - id: Q4_O3
+    label: 繼承或受贈資金
+    score: 2
+  - id: Q4_O4
+    label: 獎金或分紅
+    score: 2
+  - id: Q4_O5
+    label: 既有投資收益
+    score: 2
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+    - SRC-05
+- id: Q5
+  label: 投資理財目標
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q5_O1
+    label: 以保全投資本金為首要目標
+    score: 0
+  - id: Q5_O2
+    label: 主要追求穩定收益
+    score: 3
+  - id: Q5_O3
+    label: 以穩定收益為主並兼顧部分資本增值
+    score: 6
+  - id: Q5_O4
+    label: 穩定收益與資本增值同等重要
+    score: 9
+  - id: Q5_O5
+    label: 以資本增值為主要目標
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+    - SRC-05
+- id: Q6
+  label: 年度期望報酬
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q6_O1
+    label: 未滿5%
+    score: 0
+  - id: Q6_O2
+    label: 5%至未滿10%
+    score: 3
+  - id: Q6_O3
+    label: 10%至未滿20%
+    score: 6
+  - id: Q6_O4
+    label: 20%至未滿30%
+    score: 9
+  - id: Q6_O5
+    label: 30%以上
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+- id: Q7
+  label: 投資理財經驗
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q7_O1
+    label: 不足1年
+    score: 3
+  - id: Q7_O2
+    label: 1年至未滿3年
+    score: 6
+  - id: Q7_O3
+    label: 3年至未滿5年
+    score: 9
+  - id: Q7_O4
+    label: 累積5年或更久
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+    - SRC-03
+    - SRC-05
+- id: Q8
+  label: 投資理財熟悉程度
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q8_O1
+    label: 尚無投資理財經驗
+    score: 0
+  - id: Q8_O2
+    label: 對投資理財較不熟悉
+    score: 3
+  - id: Q8_O3
+    label: 了解常見金融商品的基本概念
+    score: 6
+  - id: Q8_O4
+    label: 熟悉多數常見金融商品
+    score: 6
+  - id: Q8_O5
+    label: 熟悉金融商品且具豐富投資經驗
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+    - SRC-03
+- id: Q9
+  label: 曾接觸的理財商品
+  type: multi
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q9_O1
+    label: 尚未使用過
+    score: 0
+  - id: Q9_O2
+    label: 外幣類存款
+    score: 2
+  - id: Q9_O3
+    label: 保險商品
+    score: 4
+  - id: Q9_O4
+    label: 債券類商品
+    score: 6
+  - id: Q9_O5
+    label: 共同基金
+    score: 8
+  - id: Q9_O6
+    label: 上市櫃股票
+    score: 10
+  - id: Q9_O7
+    label: 衍生性金融商品
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring_and_aggregation
+    public_source_refs:
+    - SRC-01
+    - SRC-03
+    - SRC-05
+- id: Q10
+  label: 每100萬元可接受最大損失
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q10_O1
+    label: 未滿5萬元
+    score: 0
+  - id: Q10_O2
+    label: 5萬至未滿15萬元
+    score: 3
+  - id: Q10_O3
+    label: 15萬至未滿25萬元
+    score: 6
+  - id: Q10_O4
+    label: 25萬至未滿40萬元
+    score: 9
+  - id: Q10_O5
+    label: 40萬元以上
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+    - SRC-03
+- id: Q11
+  label: 風險與報酬取捨
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q11_O1
+    label: 風險的重要性高於報酬
+    score: 4
+  - id: Q11_O2
+    label: 風險與報酬同等重要
+    score: 8
+  - id: Q11_O3
+    label: 報酬的重要性高於風險
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+- id: Q12
+  label: 無法提前解約商品的接受度
+  type: single
+  provenance: domain_experience_reconstruction
+  options:
+  - id: Q12_O1
+    label: 最長三年不能提領，年報酬約2%
+    score: 3
+  - id: Q12_O2
+    label: 最長五年不能提領，年報酬約3%
+    score: 6
+  - id: Q12_O3
+    label: 最長八年不能提領，年報酬約4%
+    score: 9
+  - id: Q12_O4
+    label: 最長十年不能提領，年報酬約5%
+    score: 12
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_scoring
+    public_source_refs:
+    - SRC-01
+public_statement: An anonymised portfolio reconstruction informed by prior financial-domain work; not an institution's current production questionnaire.
+piw_bands_basis:
+  normative: general_suitability_regulatory_baseline
+  implementation: operationalised_threshold
+  public_source_refs:
+  - SRC-02
+  - SRC-05
+q9_aggregation_basis:
+  normative: general_suitability_regulatory_baseline
+  implementation: operationalised_scoring_and_aggregation
+  public_source_refs:
+  - SRC-01
+  - SRC-03
+  - SRC-05
+basis_statement: Public sources support the information domains and suitability purpose; the exact answer options, scores, aggregation, and band thresholds are operationalised in this anonymised reconstruction.

@@ -1,0 +1,2 @@
+scenario,public_name,public_role,observed_signal,evidence_sufficient_to_justify,not_supported
+S4,Random validation can hide temporal failure,supporting_monitoring_module,A period-blind random split remains usable while an earlier-period model fails to transfer to the later regime.,Add forward validation and temporal monitoring before recalibration.,A claim that a real institution's PIW has drifted or that a fixed recalibration schedule is required.

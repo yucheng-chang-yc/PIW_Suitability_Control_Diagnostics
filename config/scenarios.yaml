@@ -1,0 +1,68 @@
+version: '0.2'
+seed: 20260804
+population:
+  n_clients: 6000
+  candidate_multiplier: 9
+  distribution_basis: independent_synthetic_design
+  synthetic_design_distribution:
+    1: 0.12
+    2: 0.16
+    3: 0.22
+    4: 0.2
+    5: 0.18
+    6: 0.12
+  design_tolerance_pp: 0.1
+products:
+  per_risk_level: 4
+  categories:
+  - capital_preservation
+  - income
+  - balanced
+  - growth
+scenarios:
+  S0:
+    public_name: The existing risk profile is sufficient
+    gap_profile_strength: 0.0
+    exposure_strength: 0.0
+    category_profile_strength: 0.05
+  S1:
+    public_name: Client preferences carry the missing signal
+    gap_profile_strength: 1.0
+    exposure_strength: 0.0
+    category_profile_strength: 1.0
+  S2:
+    public_name: Product exposure drives the pattern
+    gap_profile_strength: 0.0
+    exposure_strength: 1.0
+    category_profile_strength: 0.05
+analysis_views:
+  public_excludes:
+  - latent_risk_capacity
+  - latent_growth_preference
+  - latent_income_preference
+  - latent_liquidity_preference
+  - latent_knowledge
+  - truth_gap_driver
+  - truth_category_driver
+  - truth_target_gap
+  - truth_target_risk
+  truth_only:
+  - latent_risk_capacity
+  - latent_growth_preference
+  - latent_income_preference
+  - latent_liquidity_preference
+  - latent_knowledge
+  - truth_gap_driver
+  - truth_category_driver
+  - truth_target_gap
+  - truth_target_risk
+acceptance:
+  compliance_rate_min: 1.0
+  surface_mean_gap_max_difference: 0.08
+  surface_piw_conditional_gap_max_l1: 0.08
+  diagnostic:
+    S0_max_increment: 0.06
+    S1_questionnaire_increment_min: 0.12
+    S1_questionnaire_advantage_min: 0.08
+    S2_offer_exposure_increment_min: 0.35
+    S2_offer_exposure_advantage_min: 0.25

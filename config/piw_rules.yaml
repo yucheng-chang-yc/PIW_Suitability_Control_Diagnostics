@@ -1,0 +1,264 @@
+version: '0.3'
+resolution: outcomes_evaluated_from_initial_then_minimum_selected
+special_cap_4_mapping:
+  1: 1
+  2: 2
+  3: 3
+  4: 3
+  5: 4
+  6: 4
+rules:
+- id: education_junior_high_or_below
+  source: questionnaire
+  condition:
+    question: Q1
+    includes:
+    - Q1_O1
+  outcome: special_cap_4
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: product_specific_regulatory_context
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-03
+- id: minor
+  source: questionnaire
+  condition:
+    question: Q0
+    includes:
+    - Q0_O1
+    - Q0_O2
+  outcome: special_cap_4
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: legal_and_product_specific_context
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-03
+    - SRC-06
+- id: protected_disability
+  source: flags
+  condition:
+    flag: protected_disability
+    equals: true
+  outcome: special_cap_4
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: fair_treatment_context
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-04
+- id: elderly_vulnerable
+  source: flags
+  condition:
+    flag: elderly_vulnerable
+    equals: true
+  outcome: special_cap_4
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: product_specific_and_fair_treatment_context
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-03
+    - SRC-04
+- id: age_85_plus
+  source: flags
+  condition:
+    flag: age_85_plus
+    equals: true
+  outcome:
+    cap: 3
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: product_specific_and_fair_treatment_context
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-03
+    - SRC-04
+- id: guardianship_or_assistance
+  source: flags
+  condition:
+    flag: guardianship_or_assistance
+    equals: true
+  outcome:
+    cap: 2
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: external_legal_context_dependency
+    implementation: operationalised_threshold
+    public_source_refs: []
+- id: q8_q9_inconsistency
+  source: derived
+  condition:
+    all:
+    - question_score_lte:
+        question: Q8
+        value: 6
+    - question_score_gte:
+        question: Q9
+        value: 10
+  outcome: special_cap_4
+  provenance: portfolio_design_operationalised_threshold
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-01
+    - SRC-03
+- id: risk_weighted_above_return
+  source: questionnaire
+  condition:
+    question: Q11
+    includes:
+    - Q11_O1
+  outcome: special_cap_4
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-01
+- id: principal_protection_first
+  source: questionnaire
+  condition:
+    question: Q5
+    includes:
+    - Q5_O1
+  outcome:
+    cap: 1
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-01
+- id: liquidity_within_3_months
+  source: flags
+  condition:
+    flag: liquidity_within_3_months
+    equals: true
+  outcome:
+    cap: 1
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-01
+- id: expenses_at_or_above_income
+  source: flags
+  condition:
+    flag: expenses_at_or_above_income
+    equals: true
+  outcome:
+    cap: 1
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-01
+- id: no_short_term_emergency_funds
+  source: flags
+  condition:
+    flag: no_short_term_emergency_funds
+    equals: true
+  outcome:
+    cap: 1
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: general_suitability_regulatory_baseline
+    implementation: operationalised_threshold
+    public_source_refs:
+    - SRC-01
+status_rules:
+- id: cancel_professional_investor_status_when_vulnerable
+  applies_when_flag: professional_investor
+  trigger_any_flags:
+  - elderly_vulnerable
+  - protected_disability
+  - guardianship_or_assistance
+  result: professional_investor_status_cancelled
+  provenance: domain_experience_reconstruction
+  basis:
+    normative: reconstructed_operational_practice
+    implementation: declarative_status_action
+    public_source_refs: []
+flag_registry:
+  professional_investor:
+    description: External status used only to evaluate the declared status-action output.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: reconstructed_operational_practice
+      implementation: external_context_input
+      public_source_refs: []
+  protected_disability:
+    description: External protection flag supplied by the surrounding KYC context.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: fair_treatment_context
+      implementation: external_context_input
+      public_source_refs:
+      - SRC-04
+  elderly_vulnerable:
+    description: External vulnerability flag supplied by the surrounding KYC context.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: product_specific_and_fair_treatment_context
+      implementation: external_context_input
+      public_source_refs:
+      - SRC-03
+      - SRC-04
+  age_85_plus:
+    description: External age-threshold flag supplied by the surrounding KYC context.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: product_specific_and_fair_treatment_context
+      implementation: external_context_input
+      public_source_refs:
+      - SRC-03
+      - SRC-04
+  guardianship_or_assistance:
+    description: External legal-support flag supplied by the surrounding KYC context.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: external_legal_context_dependency
+      implementation: external_context_input
+      public_source_refs: []
+  liquidity_within_3_months:
+    description: Supplemental liquidity-needs flag.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: general_suitability_regulatory_baseline
+      implementation: external_context_input
+      public_source_refs:
+      - SRC-01
+  expenses_at_or_above_income:
+    description: Supplemental affordability flag.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: general_suitability_regulatory_baseline
+      implementation: external_context_input
+      public_source_refs:
+      - SRC-01
+  no_short_term_emergency_funds:
+    description: Supplemental emergency-funds flag.
+    provenance: domain_experience_reconstruction
+    basis:
+      normative: general_suitability_regulatory_baseline
+      implementation: external_context_input
+      public_source_refs:
+      - SRC-01
+risk_level_eligibility_basis:
+  normative: general_suitability_regulatory_baseline
+  implementation: operationalised_control
+  public_source_refs:
+  - SRC-02
+special_cap_4_mapping_basis:
+  normative: reconstructed_operational_practice
+  implementation: operationalised_threshold
+  public_source_refs: []
+status_action_contract:
+  mode: declarative_output_only
+  downstream_consumer: not_implemented
+  affects_risk_level_eligibility: false

@@ -1,0 +1,6 @@
+evaluation,train_period,test_period,r2,mae
+Random grouped holdout,mixed,mixed,0.26738445103702535,0.5147944462642059
+Forward temporal holdout,early,later,0.005134762816270788,0.6270906421776555
+Within-early holdout,early,early,0.3189259991555474,0.44962177406446036
+Within-later holdout,later,later,0.4721874612209501,0.46025605942840847
+Period-aware grouped holdout,mixed_with_interactions,mixed_with_interactions,0.40928712343433504,0.4616394842739779
